@@ -19,12 +19,7 @@ export interface CorsOptions {
   /** Methods advertised in preflight responses. Default: common verbs. */
   methods?: string[];
   /** Request headers allowed in preflight. Default: reflect what was asked. */
-  allowedHeaders?: string[];
-  /** Response headers the browser may expose to JS. */
-  exposedHeaders?: string[];
-  /** Allow credentials (cookies, auth headers). Default false. */
-  credentials?: boolean;
-  /** How long (seconds) a preflight result may be cached. */
+  alloweonds) a preflight result may be cached. */
   maxAge?: number;
 }
 
